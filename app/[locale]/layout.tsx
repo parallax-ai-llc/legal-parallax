@@ -34,6 +34,8 @@ export const metadata: Metadata = {
   keywords: ["history", "law", "legal", "cases", "comparative law"],
   authors: [{ name: "Parallax AI" }],
   creator: "Parallax AI",
+  /** Naver Search Advisor site ownership. */
+  verification: { other: { "naver-site-verification": "cd347088c2821f4e65b700988be837d512d8d915" } },
   metadataBase: new URL("https://historical.parallax.kr"),
   openGraph: {
     title: "Legal Parallax",
