@@ -15,5 +15,7 @@
     "run_worker_first": ["/*", "!/_next/*"]
   },
   // Bot gate refusals (worker/bot-gate.js) are logged with their network and user agent; see Workers Logs.
+  // AI source tracking (worker/ai-traffic.js)
+  "analytics_engine_datasets": [{ "binding": "AI_TRAFFIC", "dataset": "parallax_ai_traffic" }],
   "observability": { "enabled": true }
 }

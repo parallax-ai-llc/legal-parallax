@@ -8,6 +8,7 @@
 // Page requests pass the bot gate (bot-gate.js) first.
 
 import { botGateReason, botGateResponse } from "./bot-gate.js";
+import { withAiTraffic } from "./ai-traffic.js";
 import { assetRequest, correctSiteHost } from "./site-host.js";
 
 const LOCALES = ["en", "ko", "zh", "es", "fr", "de", "ja", "pt", "ar", "hi"];
@@ -68,7 +69,7 @@ function withLocaleCookie(response, locale) {
   return res;
 }
 
-export default {
+export default withAiTraffic({
   async fetch(request, env) {
     const url = new URL(request.url);
     const { pathname } = url;
@@ -97,4 +98,4 @@ export default {
     url.pathname = `/${DEFAULT_LOCALE}${pathname === "/" ? "" : pathname}`;
     return fromAssets(env, new Request(url.toString(), request));
   },
-};
+});
